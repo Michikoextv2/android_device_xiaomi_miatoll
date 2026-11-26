@@ -205,7 +205,8 @@ PRODUCT_PACKAGES += \
     SM6250Aperture \
     SM6250Launcher \
     SM6250LineageSDK \
-    SM6250LineageSettingsOverlay
+    SM6250LineageSettingsOverlay \
+    SM6250LockStyles
 
 # Partitions
 PRODUCT_PACKAGES += \

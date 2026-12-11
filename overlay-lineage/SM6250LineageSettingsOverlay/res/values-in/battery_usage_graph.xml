@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     Copyright (C) 2016-2024 crDroid Android Project
+     Copyright (C) 2023-2025 Lunaris OS Android Project
+     Copyright (C) 2024-2026 Lunaris AOSP
+
+     Licensed under the Apache License, Version 2.0 (the "License");
+     you may not use this file except in compliance with the License.
+     You may obtain a copy of the License at
+
+          http://www.apache.org/licenses/LICENSE-2.0
+
+     Unless required by applicable law or agreed to in writing, software
+     distributed under the License is distributed on an "AS IS" BASIS,
+     WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+     See the License for the specific language governing permissions and
+     limitations under the License.
+-->
+<resources>
+    <string name="battery_graph_activity_description">%1$s: layar menyala %2$s, layar mati aktif %3$s</string>
+    <string name="battery_graph_charging_hours">Jam pengisian daya</string>
+    <string name="battery_graph_daily_screen_time">Waktu layar harian</string>
+    <string name="battery_graph_empty">Riwayat baterai tidak tersedia</string>
+    <string name="battery_graph_hourly_screen_time">Waktu layar per jam</string>
+    <string name="battery_graph_hours">%1$d jam</string>
+    <string name="battery_graph_info_description">Tentang penggunaan baterai aktif</string>
+    <string name="battery_graph_last_day">24 jam terakhir</string>
+    <string name="battery_graph_last_week">7 hari terakhir</string>
+    <string name="battery_graph_legend_off">Mati</string>
+    <string name="battery_graph_legend_on">Aktif</string>
+    <string name="battery_graph_level_description">%1$s: %2$s</string>
+    <string name="battery_graph_loading">Memuat riwayat baterai…</string>
+    <string name="battery_graph_minutes">%1$dm</string>
+    <string name="battery_graph_now">Sekarang</string>
+    <string name="battery_graph_reset">Setel ulang penggunaan baterai</string>
+    <string name="battery_graph_reset_confirm">Setel ulang</string>
+    <string name="battery_graph_reset_failed">Gagal menyetel ulang penggunaan baterai. Coba lagi.</string>
+    <string name="battery_graph_reset_message">Ini menghapus grafik 24 jam terakhir dan statistik penggunaan aplikasi. Grafik 7 hari terakhir tetap disimpan. Penggunaan baru akan dicatat mulai sekarang.</string>
+    <string name="battery_graph_reset_success">Penggunaan baterai disetel ulang</string>
+    <string name="battery_graph_reset_title">Setel ulang penggunaan baterai?</string>
+    <string name="battery_graph_resetting">Menyetel ulang penggunaan baterai…</string>
+    <string name="battery_graph_screen_off">Layar mati (aktif)</string>
+    <string name="battery_graph_screen_on">Layar menyala (aktif)</string>
+    <string name="battery_graph_screen_usage">Penggunaan layar</string>
+    <string name="battery_graph_since_reset">Digunakan sejak setel ulang terakhir</string>
+    <string name="battery_graph_unavailable">—</string>
+    <string name="battery_graph_usage_info_reset">Waktu aktif saat menggunakan baterai sejak setel ulang terakhir, termasuk waktu layar menyala dan waktu perangkat bangun dengan layar mati. Setel ulang menghapus grafik 24 jam terakhir dan statistik aplikasi, tetapi grafik 7 hari tetap disimpan.</string>
+    <string name="battery_usage_breakdown_title_since_last_reset">Penggunaan baterai sejak setel ulang terakhir</string>
+</resources>

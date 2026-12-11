@@ -146,4 +146,23 @@
     <string name="clock_maker_stretch_height">Renggang tinggi</string>
     <string name="clock_maker_stretch_summary" formatted="false">100% mempertahankan proporsi awal. Renggang dari atas menjaga tepi atas tetap di tempat saat tinggi diubah. Tambahkan Waktu (digit terpisah) untuk merenggangkan tiap digit secara mandiri.</string>
     <string name="clock_maker_stretch_width">Renggang lebar</string>
+    <string name="clock_maker_aod_preview_read_only">Pratinjau layar kunci. Matikan pratinjau untuk melanjutkan mengedit jam AOD.</string>
+    <string name="clock_maker_aod_reset_element">Salin tampilan layar kunci</string>
+    <string name="clock_maker_aod_summary">Atur elemen jam yang sama untuk always-on display. Posisi, ukuran, dan efek disimpan terpisah. Tambahkan elemen dan ubah isinya di editor layar kunci.</string>
+    <string name="clock_maker_aod_title">Pembuat Jam AOD</string>
+    <string name="clock_maker_back_to_lockscreen">Kembali ke editor layar kunci</string>
+    <string name="clock_maker_edit_all">Edit semua</string>
+    <string name="clock_maker_edit_all_done">Selesai mengedit semua elemen</string>
+    <string name="clock_maker_edit_aod">Edit jam AOD</string>
+    <string name="clock_maker_fill_choose">Pilih gambar</string>
+    <string name="clock_maker_fill_members">Pilih elemen yang memakai satu gambar</string>
+    <string name="clock_maker_fill_remove">Hapus isian gambar</string>
+    <string name="clock_maker_fill_wallpaper">Gunakan wallpaper</string>
+    <string name="clock_maker_fill_x">Posisi horizontal</string>
+    <string name="clock_maker_fill_y">Posisi vertikal</string>
+    <string name="clock_maker_fill_zoom">Skala gambar</string>
+    <string name="clock_maker_image_fill">Isian gambar</string>
+    <string name="clock_maker_preview_lockscreen">Pratinjau layar kunci</string>
+    <string name="clock_maker_shared_font">Jenis huruf, ketebalan, dan miring dibagikan dengan jam layar kunci dan AOD.</string>
+    <string name="clock_maker_visible_on_aod">Tampilkan di AOD</string>
 </resources>

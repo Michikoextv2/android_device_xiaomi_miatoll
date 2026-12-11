@@ -268,4 +268,5 @@
     <string name="udfps_custom_icon_selected">Ikon kustom diterapkan</string>
     <string name="depthwall_clear_subject_confirm_message">Tindakan ini akan menghapus gambar subjek wallpaper kedalaman saat ini. Lanjutkan?</string>
     <string name="systemui_restart_process">Memulai ulang SystemUI untuk menerapkan perubahan...</string>
+    <string name="udfps_custom_icon_save_failed">Gagal menyimpan ikon sidik jari yang dipilih.</string>
 </resources>

@@ -2,4 +2,17 @@
 <resources>
 <string name="home_clock_use_small">Gunakan jam kecil</string>
 <string name="home_clock_use_small_summary">Gunakan tata letak Jam Dinamis kecil di layar utama.</string>
+    <string name="home_clock_adjust">Pratinjau jam layar utama</string>
+    <string name="home_clock_edit_fullscreen">Ketuk untuk edit layar penuh</string>
+    <string name="home_clock_editor_done">Selesai</string>
+    <string name="home_clock_editor_hint">Tarik untuk memindahkan. Tarik sudut atau cubit untuk mengubah ukuran.</string>
+    <string name="home_clock_editor_values">%1$d%% · X %2$d dp · Y %3$d dp</string>
+    <string name="home_clock_horizontal">Posisi horizontal</string>
+    <string name="home_clock_main_page_only">Hanya halaman utama</string>
+    <string name="home_clock_main_page_only_summary">Tampilkan jam hanya di halaman utama layar utama dan sembunyikan saat menggeser ke halaman lain.</string>
+    <string name="home_clock_match_lock">Sesuaikan ukuran dan posisi layar kunci</string>
+    <string name="home_clock_size">Ukuran jam layar utama</string>
+    <string name="home_clock_summary">Tampilkan jam ini di atas wallpaper, di belakang At a Glance, widget, dan ikon. Tersedia dengan launcher Lunaris.</string>
+    <string name="home_clock_title">Gunakan di layar utama</string>
+    <string name="home_clock_vertical">Posisi vertikal</string>
 </resources>

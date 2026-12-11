@@ -32,4 +32,14 @@
     <string name="extra_info_front">Bawa ke depan</string>
     <string name="extra_info_select_hint">Tambahkan widget, lalu seret ke mana saja pada pratinjau.</string>
     <string name="extra_info_picker_independent_hint">Pilih desain untuk ditambahkan ke pratinjau. Hingga lima widget dapat ditempatkan secara bebas.</string>
+    <string name="extra_info_clock_large">Jam besar</string>
+    <string name="extra_info_clock_small">Jam kecil</string>
+    <string name="extra_info_copy_large">Salin tata letak jam besar</string>
+    <string name="extra_info_edit_large">Edit tata letak jam besar</string>
+    <string name="extra_info_edit_small">Edit tata letak jam kecil</string>
+    <string name="extra_info_large_clock_hint">Ditampilkan saat tidak ada notifikasi atau media di layar kunci.</string>
+    <string name="extra_info_small_clock_hint">Ditampilkan saat notifikasi atau media membuat jam menjadi kecil. Widget di kedua tata letak ikut bergeser; yang lain muncul atau hilang.</string>
+    <string name="extra_info_small_clock_summary">Gunakan widget dan posisi berbeda saat notifikasi atau media mengecilkan jam. Widget meluncur di antara kedua tata letak saat ukuran jam berubah.</string>
+    <string name="extra_info_small_clock_title">Tata letak terpisah untuk jam kecil</string>
+    <string name="extra_info_small_clock_unsupported">Gaya jam ini tidak punya ukuran kecil, jadi hanya tata letak jam besar yang dipakai. Aktifkan Jam Dinamis atau gunakan jam bawaan untuk menampilkan tata letak ini.</string>
 </resources>

@@ -207,6 +207,7 @@ PRODUCT_PACKAGES += \
     SM6250LineageSDK \
     SM6250LineageSettingsOverlay \
     SM6250LockStyles \
+    SM6250OmniJaws \
     SM6250OptimizationEngine \
     SM6250Sandbox
 

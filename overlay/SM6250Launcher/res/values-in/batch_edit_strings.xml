@@ -33,4 +33,5 @@
         <item quantity="one">%d aplikasi dipindahkan</item>
         <item quantity="other">%d aplikasi dipindahkan</item>
     </plurals>
+    <string name="batch_edit_remove">Hapus</string>
 </resources>

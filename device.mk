@@ -13,7 +13,7 @@ $(call inherit-product, frameworks/native/build/phone-xhdpi-4096-dalvik-heap.mk)
 $(call inherit-product, hardware/qcom-caf/common/common.mk)
 
 # Inherit from dolby
-$(call inherit-product-if-exists, vendor/oneplus/dolby/oplusdolby.mk)
+$(call inherit-product-if-exists, vendor/sony/dolby/sonydolby.mk)
 
 # AAPT
 PRODUCT_AAPT_CONFIG := normal
@@ -400,3 +400,7 @@ PRODUCT_PROPERTY_OVERRIDES += \
 
 # Enable DM file pre-opting to reduce first boot time
 PRODUCT_DEX_PREOPT_GENERATE_DM_FILES := true
+
+# Lunaris Stuff
+$(call soong_config_set,surfaceflinger,frame_rate_category_high,60)
+$(call soong_config_set,surfaceflinger,frame_rate_category_min,60)

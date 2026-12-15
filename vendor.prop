@@ -168,6 +168,9 @@ drm.service.enabled=true
 persist.vendor.fingerprint.type=side
 persist.vendor.fingerprint.sensor_location=1080|760|100|local:4630946580317548417,1080|760|100|local:4630947024726438529
 
+# GFX
+ro.config.avoid_gfx_accel=false
+
 # Incremental FS
 ro.incremental.enable=true
 

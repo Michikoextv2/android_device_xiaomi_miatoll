@@ -200,7 +200,8 @@ PRODUCT_PACKAGES += \
     SM6250Frameworks \
     SM6250SystemUI \
     TelephonyResCommon \
-    WifiOverlay
+    WifiOverlay \
+    NexusLauncherOverlay
 
 PRODUCT_PACKAGES += \
     SM6250Aperture \

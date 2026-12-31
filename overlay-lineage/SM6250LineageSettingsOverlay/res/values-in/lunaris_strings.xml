@@ -1748,6 +1748,7 @@
     <string name="lockscreen_media_art_filter_title">Gaya sampul media</string>
     <string name="lockscreen_media_art_filter_summary">Pilih filter sampul atau album berbingkai dengan seni gerak</string>
     <string name="lockscreen_media_art_framed_album">Album berbingkai</string>
+    <string name="lockscreen_media_art_fade_blur">Buram pudar</string>
     <string name="lockscreen_media_art_pixel_size_title">Ukuran piksel sampul media</string>
     <string name="lockscreen_media_art_pixel_size_summary">Atur ukuran piksel untuk gambar media yang ditampilkan di layar kunci</string>
 
@@ -3133,11 +3134,11 @@
     <string name="max_music_volume_title">Media</string>
     <string name="max_notification_volume_title">Notifikasi</string>
     <string name="max_ring_volume_title">Dering</string>
-    <string name="power_insight_alarm_freq_1">Setiap perubahan 1%</string>
-    <string name="power_insight_alarm_freq_10">Setiap perubahan 10%</string>
-    <string name="power_insight_alarm_freq_5">Setiap perubahan 5%</string>
+    <string name="power_insight_alarm_freq_1" formatted="false">Setiap perubahan 1%</string>
+    <string name="power_insight_alarm_freq_10" formatted="false">Setiap perubahan 10%</string>
+    <string name="power_insight_alarm_freq_5" formatted="false">Setiap perubahan 5%</string>
     <string name="power_insight_chart_scrub_hint">geser untuk memeriksa</string>
-    <string name="power_insight_full_charge_alarm_summary">Ingatkan saat baterai mencapai 100%</string>
+    <string name="power_insight_full_charge_alarm_summary" formatted="false">Ingatkan saat baterai mencapai 100%</string>
     <string name="power_insight_health_weighting_note" formatted="false">Dibobot 70% kapasitas + 30% siklus.</string>
     <string name="power_insight_inspecting">memeriksa</string>
     <string name="power_insight_plug_ac">AC</string>

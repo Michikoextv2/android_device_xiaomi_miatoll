@@ -83,6 +83,7 @@
         <item>Skala abu-abu + buram</item>
         <item>Efek pikselasi/mosaik</item>
         <item>@string/lockscreen_media_art_framed_album</item>
+        <item>@string/lockscreen_media_art_fade_blur</item>
     </string-array>
 
     <string-array name="udfps_icon_type_entries">
@@ -131,6 +132,8 @@
         <item>Lingkaran</item>
         <item>Kotak membulat</item>
         <item>Riak air</item>
+        <item>Cahaya</item>
+        <item>Cincin bercahaya</item>
     </string-array>
 
     <string-array name="playback_speed_entries">

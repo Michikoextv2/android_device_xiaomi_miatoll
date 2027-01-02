@@ -9,6 +9,10 @@ TARGET_SUPPORTS_OMX_SERVICE := false
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/non_ab_device.mk)
 
+# Device ships its own Qualcomm WFD stack (prebuilt WfdCommon boot jar + WfdService).
+# Avoid inheriting hardware/lineage/wfd/wfd.mk, which defines a second WfdCommon.
+TARGET_PROVIDES_WFD := true
+
 # Inherit some common PixelOS stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
